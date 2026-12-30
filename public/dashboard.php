@@ -13,8 +13,8 @@ $stmt->execute([$userId]);
 $hasSeeker = (bool)$stmt->fetch();
 
 $active = $_SESSION['active_role'] ?? ($hasEmployer ? 'employer' : 'job_seeker');
-if ($active === 'employer' && $hasEmployer) { header('Location: employer-home.php'); exit; }
-if ($active === 'job_seeker' && $hasSeeker) { header('Location: seeker-home.php'); exit; }
+if ($active === 'employer' && $hasEmployer) { $_SESSION['active_role']='employer'; header('Location: employer-home.php'); exit; }
+if ($active === 'job_seeker' && $hasSeeker) { $_SESSION['active_role']='job_seeker'; header('Location: seeker-home.php'); exit; }
 if ($hasEmployer) { $_SESSION['active_role']='employer'; header('Location: employer-home.php'); exit; }
 if ($hasSeeker) { $_SESSION['active_role']='job_seeker'; header('Location: seeker-home.php'); exit; }
 header('Location: role-selection.php'); exit;

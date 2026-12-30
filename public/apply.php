@@ -67,11 +67,11 @@ if ($tab === 'invited') {
     $stmt=$pdo->prepare($countSql);$stmt->execute($countParams);$total=(int)$stmt->fetchColumn();
 } else {
     $sql = 'SELECT j.id,j.title,j.employment_type,j.job_type,j.workplace_type,j.experience_required,j.salary,j.address,j.description,e.company_name,e.logo_path FROM jobs j JOIN employer_profiles e ON e.id=j.employer_id WHERE j.is_deleted=0 AND e.deleted_at IS NULL AND NOT EXISTS (SELECT 1 FROM job_rejections r WHERE r.job_id=j.id AND r.job_seeker_id=?) AND NOT EXISTS (SELECT 1 FROM applications a WHERE a.job_id=j.id AND a.job_seeker_id=?)';
-    $params=[$seeker['id']];
+    $params=[$seeker['id'],$seeker['id']];
     if($q!==''){ $sql.=' AND (j.title LIKE ? OR e.company_name LIKE ? OR j.description LIKE ?)';$like='%'.$q.'%';$params[]=$like;$params[]=$like;$params[]=$like; }
     $sql.=' ORDER BY j.created_at DESC LIMIT ? OFFSET ?';
     $stmt=$pdo->prepare($sql);foreach($params as $i=>$v)$stmt->bindValue($i+1,$v);$stmt->bindValue(count($params)+1,$perPage,PDO::PARAM_INT);$stmt->bindValue(count($params)+2,$offset,PDO::PARAM_INT);$stmt->execute();$rows=$stmt->fetchAll();
-    $countSql='SELECT COUNT(*) FROM jobs j JOIN employer_profiles e ON e.id=j.employer_id WHERE j.is_deleted=0 AND e.deleted_at IS NULL AND NOT EXISTS (SELECT 1 FROM job_rejections r WHERE r.job_id=j.id AND r.job_seeker_id=?) AND NOT EXISTS (SELECT 1 FROM applications a WHERE a.job_id=j.id AND a.job_seeker_id=?)';$countParams=[$seeker['id']];
+    $countSql='SELECT COUNT(*) FROM jobs j JOIN employer_profiles e ON e.id=j.employer_id WHERE j.is_deleted=0 AND e.deleted_at IS NULL AND NOT EXISTS (SELECT 1 FROM job_rejections r WHERE r.job_id=j.id AND r.job_seeker_id=?) AND NOT EXISTS (SELECT 1 FROM applications a WHERE a.job_id=j.id AND a.job_seeker_id=?)';$countParams=[$seeker['id'],$seeker['id']];
     if($q!==''){ $countSql.=' AND (j.title LIKE ? OR e.company_name LIKE ? OR j.description LIKE ?)';$like='%'.$q.'%';$countParams[]=$like;$countParams[]=$like;$countParams[]=$like; }
     $stmt=$pdo->prepare($countSql);$stmt->execute($countParams);$total=(int)$stmt->fetchColumn();
 }

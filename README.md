@@ -65,6 +65,156 @@ The product tagline defined in the client requirements is:
 
 ---
 
+# 📸 Screenshots
+
+Every screen in the app, captured with sample data. Click an image to view it full size.
+
+## 🔐 Sign In & Registration
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Sign In</strong><br><a href="docs/screenshots/01-login.png"><img src="docs/screenshots/01-login.png" alt="Sign In screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Create Account</strong><br><a href="docs/screenshots/02-register.png"><img src="docs/screenshots/02-register.png" alt="Create Account screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Verify OTP</strong><br><a href="docs/screenshots/03-verify-otp.png"><img src="docs/screenshots/03-verify-otp.png" alt="Verify OTP screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Choose Role</strong><br><a href="docs/screenshots/04-role-selection.png"><img src="docs/screenshots/04-role-selection.png" alt="Choose Role screen" width="100%"></a></td>
+  </tr>
+</table>
+
+## 🧭 Profile Setup Wizards
+
+<details>
+<summary><strong>Employer setup (8 steps)</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>1. Company Name</strong><br><a href="docs/screenshots/employer-setup-01.png"><img src="docs/screenshots/employer-setup-01.png" alt="1. Company Name screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>2. Location</strong><br><a href="docs/screenshots/employer-setup-02.png"><img src="docs/screenshots/employer-setup-02.png" alt="2. Location screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>3. Industry</strong><br><a href="docs/screenshots/employer-setup-03.png"><img src="docs/screenshots/employer-setup-03.png" alt="3. Industry screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>4. Position</strong><br><a href="docs/screenshots/employer-setup-04.png"><img src="docs/screenshots/employer-setup-04.png" alt="4. Position screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>5. Employment Type</strong><br><a href="docs/screenshots/employer-setup-05.png"><img src="docs/screenshots/employer-setup-05.png" alt="5. Employment Type screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>6. Salary</strong><br><a href="docs/screenshots/employer-setup-06.png"><img src="docs/screenshots/employer-setup-06.png" alt="6. Salary screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>7. Job Detail</strong><br><a href="docs/screenshots/employer-setup-07.png"><img src="docs/screenshots/employer-setup-07.png" alt="7. Job Detail screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>8. Company Logo</strong><br><a href="docs/screenshots/employer-setup-08.png"><img src="docs/screenshots/employer-setup-08.png" alt="8. Company Logo screen" width="100%"></a></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Job seeker setup (12 steps)</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>1. Name</strong><br><a href="docs/screenshots/seeker-setup-01.png"><img src="docs/screenshots/seeker-setup-01.png" alt="1. Name screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>2. Age</strong><br><a href="docs/screenshots/seeker-setup-02.png"><img src="docs/screenshots/seeker-setup-02.png" alt="2. Age screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>3. Location</strong><br><a href="docs/screenshots/seeker-setup-03.png"><img src="docs/screenshots/seeker-setup-03.png" alt="3. Location screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>4. Nationality</strong><br><a href="docs/screenshots/seeker-setup-04.png"><img src="docs/screenshots/seeker-setup-04.png" alt="4. Nationality screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>5. Qualification</strong><br><a href="docs/screenshots/seeker-setup-05.png"><img src="docs/screenshots/seeker-setup-05.png" alt="5. Qualification screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>6. Tickets</strong><br><a href="docs/screenshots/seeker-setup-06.png"><img src="docs/screenshots/seeker-setup-06.png" alt="6. Tickets screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>7. Experience</strong><br><a href="docs/screenshots/seeker-setup-07.png"><img src="docs/screenshots/seeker-setup-07.png" alt="7. Experience screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>8. Expected Salary</strong><br><a href="docs/screenshots/seeker-setup-08.png"><img src="docs/screenshots/seeker-setup-08.png" alt="8. Expected Salary screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>9. Employment Type</strong><br><a href="docs/screenshots/seeker-setup-09.png"><img src="docs/screenshots/seeker-setup-09.png" alt="9. Employment Type screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>10. Industries</strong><br><a href="docs/screenshots/seeker-setup-10.png"><img src="docs/screenshots/seeker-setup-10.png" alt="10. Industries screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>11. Profile Picture</strong><br><a href="docs/screenshots/seeker-setup-11.png"><img src="docs/screenshots/seeker-setup-11.png" alt="11. Profile Picture screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>12. CV</strong><br><a href="docs/screenshots/seeker-setup-12.png"><img src="docs/screenshots/seeker-setup-12.png" alt="12. CV screen" width="100%"></a></td>
+  </tr>
+</table>
+
+</details>
+
+## 👨‍💼 Employer
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Home: Review Candidates</strong><br><a href="docs/screenshots/employer-home.png"><img src="docs/screenshots/employer-home.png" alt="Home: Review Candidates screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Search: People</strong><br><a href="docs/screenshots/employer-search-people.png"><img src="docs/screenshots/employer-search-people.png" alt="Search: People screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Search: Job</strong><br><a href="docs/screenshots/employer-search-job.png"><img src="docs/screenshots/employer-search-job.png" alt="Search: Job screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Search: Invited</strong><br><a href="docs/screenshots/employer-search-invited.png"><img src="docs/screenshots/employer-search-invited.png" alt="Search: Invited screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Search: Applied</strong><br><a href="docs/screenshots/employer-search-applied.png"><img src="docs/screenshots/employer-search-applied.png" alt="Search: Applied screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Interviews</strong><br><a href="docs/screenshots/employer-interview.png"><img src="docs/screenshots/employer-interview.png" alt="Interviews screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Post Job</strong><br><a href="docs/screenshots/employer-post-job.png"><img src="docs/screenshots/employer-post-job.png" alt="Post Job screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Edit Job</strong><br><a href="docs/screenshots/employer-edit-job.png"><img src="docs/screenshots/employer-edit-job.png" alt="Edit Job screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Delete Job</strong><br><a href="docs/screenshots/employer-delete-job.png"><img src="docs/screenshots/employer-delete-job.png" alt="Delete Job screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Notifications</strong><br><a href="docs/screenshots/employer-notifications.png"><img src="docs/screenshots/employer-notifications.png" alt="Notifications screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Profile</strong><br><a href="docs/screenshots/employer-profile.png"><img src="docs/screenshots/employer-profile.png" alt="Profile screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Edit Profile</strong><br><a href="docs/screenshots/employer-edit-profile.png"><img src="docs/screenshots/employer-edit-profile.png" alt="Edit Profile screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Notification Settings</strong><br><a href="docs/screenshots/employer-notification-settings.png"><img src="docs/screenshots/employer-notification-settings.png" alt="Notification Settings screen" width="100%"></a></td>
+  </tr>
+</table>
+
+## 👨‍🎓 Job Seeker
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Home: Review Jobs</strong><br><a href="docs/screenshots/seeker-home.png"><img src="docs/screenshots/seeker-home.png" alt="Home: Review Jobs screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Apply: Invited</strong><br><a href="docs/screenshots/seeker-apply-invited.png"><img src="docs/screenshots/seeker-apply-invited.png" alt="Apply: Invited screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Apply: Applied</strong><br><a href="docs/screenshots/seeker-apply-applied.png"><img src="docs/screenshots/seeker-apply-applied.png" alt="Apply: Applied screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Apply: More Jobs for You</strong><br><a href="docs/screenshots/seeker-apply-more.png"><img src="docs/screenshots/seeker-apply-more.png" alt="Apply: More Jobs for You screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Interviews</strong><br><a href="docs/screenshots/seeker-interview.png"><img src="docs/screenshots/seeker-interview.png" alt="Interviews screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Notifications</strong><br><a href="docs/screenshots/seeker-notifications.png"><img src="docs/screenshots/seeker-notifications.png" alt="Notifications screen" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Profile</strong><br><a href="docs/screenshots/seeker-profile.png"><img src="docs/screenshots/seeker-profile.png" alt="Profile screen" width="100%"></a></td>
+    <td width="50%" align="center" valign="top"><strong>Notification Settings</strong><br><a href="docs/screenshots/seeker-notification-settings.png"><img src="docs/screenshots/seeker-notification-settings.png" alt="Notification Settings screen" width="100%"></a></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Edit Profile (long page)</strong></summary>
+
+<table>
+  <tr>
+    <td width="100%" align="center" valign="top"><strong>Edit Profile</strong><br><a href="docs/screenshots/seeker-edit-profile.png"><img src="docs/screenshots/seeker-edit-profile.png" alt="Edit Profile screen" width="100%"></a></td>
+  </tr>
+</table>
+
+</details>
+
+## 💳 Subscription Plans
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>Update Plan (both roles)</strong><br><a href="docs/screenshots/plans.png"><img src="docs/screenshots/plans.png" alt="Update Plan (both roles) screen" width="100%"></a></td>
+  </tr>
+</table>
+
+---
+
+
 # ✨ Key Features
 
 ## 🔐 Authentication & Account Management
@@ -430,7 +580,9 @@ HireSwipe/
 │   └── images/
 │
 ├── database/
-│   └── hireswipe.sql
+│   ├── schema.sql
+│   ├── reference_data.sql
+│   └── sample_data.sql
 │
 ├── README.md
 └── .gitignore
@@ -516,17 +668,17 @@ hireswipe
 
 ---
 
-## 5️⃣ Import the SQL File
+## 5️⃣ Import the SQL Files
 
-Import:
+Import these files through phpMyAdmin, in this order:
 
 ```text
-database/hireswipe.sql
+1. database/schema.sql          (tables)
+2. database/reference_data.sql  (industries and company preferences)
+3. database/sample_data.sql     (demo users and jobs)
 ```
 
-through phpMyAdmin.
-
-The SQL file contains the database structure, reference data and sample data required for testing.
+The order matters because each file depends on the one before it.
 
 The client requirements explicitly require a database script containing the table structure, reference lists, and sample users, jobs and candidates.
 
