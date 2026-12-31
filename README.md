@@ -1217,6 +1217,6 @@ Developed as a **Phase 1 responsive web application** based on the provided Hire
 
 ## ⭐ If you find this project useful
 
-Consider giving the repository a ⭐ and sharing feedback.
+Consider giving the repository a ⭐ and sharing feedback.!
 
 **Built with PHP • MySQL • HTML • CSS • JavaScript**
